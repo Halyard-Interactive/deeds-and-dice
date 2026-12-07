@@ -1,0 +1,91 @@
+<p align="center"><img src="images/header.jpg" alt="Deeds &amp; Dice" width="100%"></p>
+
+Deeds & Dice is a property board game for the Nintendo 3DS family. Buy the streets, build on them, collect the rent, and try to be the last one with any money. Up to four people can pass one console around, and the computer plays the seats nobody takes.
+
+<p align="center">
+  <img src="images/shot-seaside.jpg" alt="Picking a prize card at the Seaside arcade" width="32%">
+  <img src="images/shot-fairytale.jpg" alt="Snow on the Fairy Tale board" width="32%">
+  <img src="images/shot-space.jpg" alt="The Outer Space board" width="32%">
+</p>
+<p align="center">
+  <img src="images/shot-west.jpg" alt="Evening sun on the Wild West board" width="32%">
+  <img src="images/shot-boards.jpg" alt="Choosing a board" width="32%">
+  <img src="images/shot-collection.jpg" alt="The collection of pieces" width="32%">
+</p>
+
+## Install
+
+You need a 3DS or 2DS with custom firmware and [FBI](https://github.com/nh-server/FBI-NH).
+
+<img src="images/install-qr.png" alt="QR code that installs the latest version" width="220" align="right">
+
+1. Open FBI and go to Remote Install, then Scan QR Code.
+2. Point the console at the code on this page.
+3. Press A when FBI asks. The game appears on the HOME Menu.
+
+The code always fetches the newest version. If you'd rather copy it over yourself, put [DeedsAndDice.cia](https://github.com/ShadowsDistant/deeds-and-dice/releases/latest/download/DeedsAndDice.cia) on your SD card and install it from FBI's SD menu.
+
+After that, the game updates itself. It looks for a new release here when it starts, downloads it in the background, and asks you to restart when it's ready. Any Wi-Fi network will do.
+
+<br clear="right">
+
+## The boards
+
+| Board | What's on it | How to get it |
+| --- | --- | --- |
+| Town | An ordinary town, and a good first board | Open from the start |
+| World Cities | Porto to New York | Open from the start |
+| Companies | Made-up firms with offices and towers | Open from the start |
+| Cease & Desist | Different rules: you win by breaking up somebody else's monopoly | Open from the start |
+| Seaside | A shorter board with a pier and an arcade | Win a game |
+| Wild West | A main street, a railway and a gold mine | Win 3 games |
+| Fairy Tale | A castle, a village and a secret passage | Win 5 games |
+| Outer Space | A moon base and wormholes | Win 8 games |
+
+A Quick game deals everyone a few properties at the start and stops after 30 rounds. A full game goes on until one player is left. You can also change the house rules: auctions, mortgages, the jail fine, money on the free corner and so on.
+
+## Pieces and dice
+
+<p align="center"><img src="images/pieces.jpg" alt="All twenty pieces" width="100%"></p>
+
+There are 20 pieces and 10 sets of dice. Some are there from the start. The rest open up as you play, for things like rolling ten doubles or winning a couple of auctions. The dice you pick are only used for your own rolls.
+
+## Weather
+
+<p align="center">
+  <img src="images/weather-sun.jpg" alt="A sunny day" width="32%">
+  <img src="images/weather-rain.jpg" alt="Rain" width="32%">
+  <img src="images/weather-snow.jpg" alt="Snow" width="32%">
+</p>
+
+The model town in the middle of the board has weather and a time of day, and so does the room around it. By default they change over the course of a game. If you set Settings > Weather to Live, the game uses the real weather and daylight where you are.
+
+Live is off until you choose it. To work out where you are, the game asks [GeoJS](https://www.geojs.io/) for the rough location of your internet address (or ipwho.is if GeoJS is down). It rounds that to about 10 km and asks [Open-Meteo](https://open-meteo.com/) for the weather there. The location isn't saved, on the console or anywhere else by the game.
+
+## Playing
+
+Everything works with the buttons or the touch screen. A does whatever is highlighted and B goes back. To roll, press A, flick the dice up the touch screen, or shake the console.
+
+If you're stuck, tap the question mark. It suggests a move and tells you why.
+
+## Which consoles it runs on
+
+3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. The 3D slider works on the models that have one. On the small-screen models the camera sits a little closer to the board, and if an older console can't keep up, the game drops some of the scenery before it drops frames.
+
+The download is about 35 MB. Leave roughly 80 MB free on the SD card so updates have room to install.
+
+## Questions
+
+**FBI says the download failed.** Check the date and time in System Settings, then try again. If the code still won't work, use the .cia link above.
+
+**Where are my saved games?** In `/3ds/ceasedesist/` on the SD card. Deleting the game from the HOME Menu leaves them there, so you can reinstall and carry on.
+
+**Can I play over local wireless or online?** No, it's one console for now.
+
+**Something's broken.** Open an [issue](https://github.com/ShadowsDistant/deeds-and-dice/issues) and say which console you have and what you were doing. The version number is at the bottom of the title screen.
+
+## Credits
+
+The music is by Cleyton Kauffman, Brian Boyko and Bryan Teoh. Most of the sounds are Kenney's. Weather data comes from [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Fonts, libraries and licences are listed in [CREDITS.md](CREDITS.md).
+
+This is a homebrew game. Nintendo didn't make it and has nothing to do with it.
