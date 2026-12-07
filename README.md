@@ -31,6 +31,8 @@ After that, the game updates itself. It looks for a new release here when it sta
 
 ## The boards
 
+<p align="center"><img src="images/boards.jpg" alt="The eight boards" width="100%"></p>
+
 | Board | What's on it | How to get it |
 | --- | --- | --- |
 | Town | An ordinary town, and a good first board | Open from the start |
@@ -49,6 +51,8 @@ A Quick game deals everyone a few properties at the start and stops after 30 rou
 <p align="center"><img src="images/pieces.jpg" alt="All twenty pieces" width="100%"></p>
 
 There are 20 pieces and 10 sets of dice. Some are there from the start. The rest open up as you play, for things like rolling ten doubles or winning a couple of auctions. The dice you pick are only used for your own rolls.
+
+<p align="center"><img src="images/dice.jpg" alt="The ten sets of dice" width="100%"></p>
 
 ## Weather
 
