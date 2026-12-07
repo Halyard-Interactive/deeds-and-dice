@@ -68,7 +68,7 @@ Live is off until you choose it. To work out where you are, the game asks [GeoJS
 
 ## Playing
 
-Everything works with the buttons or the touch screen. A does whatever is highlighted and B goes back. To roll, press A, flick the dice up the touch screen, or shake the console.
+Everything works with the buttons or the touch screen. A does whatever is highlighted and B goes back. To roll, press A, flick the dice up the touch screen, or shake the console and stop to throw them.
 
 If you're stuck, tap the question mark. It suggests a move and tells you why.
 
