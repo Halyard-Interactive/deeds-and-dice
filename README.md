@@ -17,7 +17,7 @@ Deeds & Dice is a property board game for the Nintendo 3DS family. Buy the stree
 
 You need a 3DS or 2DS with custom firmware and [FBI](https://github.com/nh-server/FBI-NH).
 
-<img src="images/install-qr.png" alt="QR code that installs the latest version" width="220" align="right">
+<img src="images/install-qr.png" alt="QR code that installs the latest version" width="280" align="right">
 
 1. Open FBI and go to Remote Install, then Scan QR Code.
 2. Point the console at the code on this page.
@@ -90,6 +90,6 @@ The download is about 35 MB. Leave roughly 80 MB free on the SD card so updates 
 
 ## Credits
 
-The music is by Cleyton Kauffman, Brian Boyko and Bryan Teoh. Most of the sounds are Kenney's. Weather data comes from [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Fonts, libraries and licences are listed in [CREDITS.md](CREDITS.md).
+The music is by Cleyton Kauffman, Brian Boyko and Bryan Teoh. Most of the sounds are Kenney's. Weather data comes from [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Fonts, libraries and licenses are listed in [CREDITS.md](CREDITS.md).
 
 This is a homebrew game. Nintendo didn't make it and has nothing to do with it.

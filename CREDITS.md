@@ -14,7 +14,7 @@ Recorded by [Kenney](https://kenney.nl) (Casino Audio, Impact Sounds, RPG Audio 
 
 ## Pictures
 
-The boards, pieces and scenes were modelled and rendered in Blender, with some surface materials from [Poly Haven](https://polyhaven.com) (CC0 1.0).
+The boards, pieces and scenes were modeled and rendered in Blender, with some surface materials from [Poly Haven](https://polyhaven.com) (CC0 1.0).
 
 ## Weather
 
@@ -24,26 +24,26 @@ Weather data by [Open-Meteo.com](https://open-meteo.com/), [CC BY 4.0](https://c
 
 All under the SIL Open Font License 1.1.
 
-| Font | Licence |
+| Font | License |
 | --- | --- |
-| Fredoka | [font-fredoka.txt](licences/font-fredoka.txt) |
-| Libre Franklin | [font-librefranklin.txt](licences/font-librefranklin.txt) |
-| Rokkitt | [font-rokkitt.txt](licences/font-rokkitt.txt) |
-| Barlow Condensed | [font-barlowcondensed.txt](licences/font-barlowcondensed.txt) |
-| Saira Extra Condensed | [font-sairaextracondensed.txt](licences/font-sairaextracondensed.txt) |
-| Libre Bodoni | [font-librebodoni.txt](licences/font-librebodoni.txt) |
+| Fredoka | [font-fredoka.txt](licenses/font-fredoka.txt) |
+| Libre Franklin | [font-librefranklin.txt](licenses/font-librefranklin.txt) |
+| Rokkitt | [font-rokkitt.txt](licenses/font-rokkitt.txt) |
+| Barlow Condensed | [font-barlowcondensed.txt](licenses/font-barlowcondensed.txt) |
+| Saira Extra Condensed | [font-sairaextracondensed.txt](licenses/font-sairaextracondensed.txt) |
+| Libre Bodoni | [font-librebodoni.txt](licenses/font-librebodoni.txt) |
 
 ## Libraries
 
 Built with [devkitPro](https://devkitpro.org). These are inside the game:
 
-| Library | Used for | Licence |
+| Library | Used for | License |
 | --- | --- | --- |
-| libctru | talking to the console | [zlib](licences/libctru.txt) |
-| citro3d, citro2d | drawing | [zlib](licences/citro3d.txt), [zlib](licences/citro2d.txt) |
-| curl | downloads | [curl](licences/curl.txt) |
-| Mbed TLS | encryption and checksums | [Apache 2.0](licences/mbedtls.txt) |
-| zlib | used by curl | [zlib](licences/zlib.txt) |
-| newlib | C library | [several](licences/newlib.txt) |
+| libctru | talking to the console | [zlib](licenses/libctru.txt) |
+| citro3d, citro2d | drawing | [zlib](licenses/citro3d.txt), [zlib](licenses/citro2d.txt) |
+| curl | downloads | [curl](licenses/curl.txt) |
+| Mbed TLS | encryption and checksums | [Apache 2.0](licenses/mbedtls.txt) |
+| zlib | used by curl | [zlib](licenses/zlib.txt) |
+| newlib | C library | [several](licenses/newlib.txt) |
 
 The list of certificate authorities is Mozilla's, taken from [curl.se](https://curl.se/docs/caextract.html) (MPL 2.0).
