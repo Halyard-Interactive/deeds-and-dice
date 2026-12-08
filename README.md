@@ -3,9 +3,9 @@
 Deeds & Dice is a property board game for the Nintendo 3DS and 2DS. Buy the streets, build on them, collect the rent, and try to be the last one with any money. Up to four people can pass one console around or play on their own consoles over local wireless, and the computer plays the seats nobody takes.
 
 <p align="center">
-  <a href="https://github.com/ShadowsDistant/deeds-and-dice/releases/latest/download/DeedsAndDice.cia">Download</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Halyard-Interactive/deeds-and-dice/releases/latest/download/DeedsAndDice.cia">Download</a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ShadowsDistant/deeds-and-dice/releases">What's new</a>
+  <a href="https://github.com/Halyard-Interactive/deeds-and-dice/releases">What's new</a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ You need a 3DS or 2DS with [custom firmware](https://3ds.hacks.guide) and [FBI](
 2. Point the camera at the code on this page.
 3. Press A when FBI asks. The game appears on the HOME Menu.
 
-The code always installs the newest version. Without a camera, copy [DeedsAndDice.cia](https://github.com/ShadowsDistant/deeds-and-dice/releases/latest/download/DeedsAndDice.cia) to the SD card and install it from FBI's SD menu.
+The code always installs the newest version. Without a camera, copy [DeedsAndDice.cia](https://github.com/Halyard-Interactive/deeds-and-dice/releases/latest/download/DeedsAndDice.cia) to the SD card and install it from FBI's SD menu.
 
 After that, the game updates itself. It looks for a new release here when it starts, downloads it in the background, and asks you to restart when it's ready. Any Wi-Fi network will do.
 
@@ -143,7 +143,7 @@ Live weather is off until you choose it. To work out where you are, the game ask
 
 **Can I play online?** No, only with people in the same room.
 
-**Something else.** [Open an issue](https://github.com/ShadowsDistant/deeds-and-dice/issues) and say which console you have, what you were doing, and the version shown on the title screen.
+**Something else.** [Open an issue](https://github.com/Halyard-Interactive/deeds-and-dice/issues) and say which console you have, what you were doing, and the version shown on the title screen.
 
 ## Credits
 
@@ -151,6 +151,6 @@ The music is by Cleyton Kauffman, Brian Boyko and Bryan Teoh. Most of the sounds
 
 ---
 
-Made by Halyard Interactive, who also make [Sizzle & Fizz](https://github.com/ShadowsDistant/sizzle-and-fizz) and [Popcorn & Play](https://github.com/ShadowsDistant/popcorn-and-play).
+Made by Halyard Interactive, who also make [Sizzle & Fizz](https://github.com/Halyard-Interactive/sizzle-and-fizz) and [Popcorn & Play](https://github.com/Halyard-Interactive/popcorn-and-play).
 
 This is homebrew. Nintendo didn't make it and has nothing to do with it.
