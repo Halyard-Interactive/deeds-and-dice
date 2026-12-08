@@ -1,29 +1,30 @@
-<p align="center"><img src="images/header.jpg" alt="Deeds &amp; Dice" width="100%"></p>
+<p align="center"><img src="images/banner.jpg" alt="Deeds &amp; Dice: seven playing pieces and two dice on the board, the model town behind them" width="100%"></p>
 
-Deeds & Dice is a property board game for the Nintendo 3DS family. Buy the streets, build on them, collect the rent, and try to be the last one with any money. Up to four people can pass one console around or play on their own consoles over local wireless, and the computer plays the seats nobody takes.
+Deeds & Dice is a property board game for the Nintendo 3DS and 2DS. Buy the streets, build on them, collect the rent, and try to be the last one with any money. Up to four people can pass one console around or play on their own consoles over local wireless, and the computer plays the seats nobody takes.
 
 <p align="center">
-  <img src="images/shot-seaside.jpg" alt="Picking a prize card at the Seaside arcade" width="32%">
-  <img src="images/shot-fairytale.jpg" alt="Snow on the Fairy Tale board" width="32%">
-  <img src="images/shot-space.jpg" alt="The Outer Space board" width="32%">
+  <a href="https://github.com/ShadowsDistant/deeds-and-dice/releases/latest/download/DeedsAndDice.cia">Download</a> &nbsp;·&nbsp;
+  <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ShadowsDistant/deeds-and-dice/releases">What's new</a>
 </p>
+
 <p align="center">
-  <img src="images/shot-west.jpg" alt="Evening sun on the Wild West board" width="32%">
-  <img src="images/shot-boards.jpg" alt="Choosing a board" width="32%">
-  <img src="images/shot-collection.jpg" alt="The collection of pieces" width="32%">
+  <img src="images/seaside.webp" alt="Picking a prize card at the Seaside arcade" width="32%">
+  <img src="images/west.webp" alt="Rolling the dice on the Wild West board" width="32%">
+  <img src="images/collection.webp" alt="The collection of pieces" width="32%">
 </p>
 
 ## Install
 
-You need a 3DS or 2DS with custom firmware and [FBI](https://github.com/nh-server/FBI-NH).
+<img src="images/install-qr.png" alt="QR code that installs the newest version" width="220" align="right">
 
-<img src="images/install-qr.png" alt="QR code that installs the latest version" width="280" align="right">
+You need a 3DS or 2DS with [custom firmware](https://3ds.hacks.guide) and [FBI](https://github.com/nh-server/FBI-NH).
 
-1. Open FBI and go to Remote Install, then Scan QR Code.
-2. Point the console at the code on this page.
+1. On the console, open FBI and choose Remote Install, then Scan QR Code.
+2. Point the camera at the code on this page.
 3. Press A when FBI asks. The game appears on the HOME Menu.
 
-The code always fetches the newest version. If you'd rather copy it over yourself, put [DeedsAndDice.cia](https://github.com/ShadowsDistant/deeds-and-dice/releases/latest/download/DeedsAndDice.cia) on your SD card and install it from FBI's SD menu.
+The code always installs the newest version. Without a camera, copy [DeedsAndDice.cia](https://github.com/ShadowsDistant/deeds-and-dice/releases/latest/download/DeedsAndDice.cia) to the SD card and install it from FBI's SD menu.
 
 After that, the game updates itself. It looks for a new release here when it starts, downloads it in the background, and asks you to restart when it's ready. Any Wi-Fi network will do.
 
@@ -31,10 +32,10 @@ After that, the game updates itself. It looks for a new release here when it sta
 
 ## The boards
 
-<p align="center"><img src="images/boards.jpg" alt="The eight boards" width="100%"></p>
+<p align="center"><img src="images/all-boards.jpg" alt="The eight boards" width="100%"></p>
 
 | Board | What's on it | How to get it |
-| --- | --- | --- |
+|---|---|---|
 | Town | An ordinary town, and a good first board | Open from the start |
 | World Cities | Porto to New York | Open from the start |
 | Companies | Made-up firms with offices and towers | Open from the start |
@@ -46,25 +47,25 @@ After that, the game updates itself. It looks for a new release here when it sta
 
 A Quick game deals everyone a few properties at the start and stops after 30 rounds. A full game goes on until one player is left. You can also change the house rules: auctions, mortgages, the jail fine, money on the free corner and so on.
 
-## Your own boards
-
 <p align="center">
-  <img src="images/maker-edit.jpg" alt="Changing a street on a board of your own" width="32%">
-  <img src="images/maker-code.jpg" alt="The QR code that shares a board" width="32%">
-  <img src="images/maker-board.jpg" alt="The board on the console that scanned it" width="32%">
+  <img src="images/boards.webp" alt="Choosing a board" width="32%">
+  <img src="images/fairytale.webp" alt="Snow on the Fairy Tale board" width="32%">
+  <img src="images/space.webp" alt="The Outer Space board" width="32%">
 </p>
+
+## Your own boards
 
 Make a board starts from one of the boards above. Change the names of the streets, groups and stations, pick colors, and make things cheaper or more expensive. You can play it straight away, and you can keep four.
 
 To give a board to somebody, choose Share it and have them scan the code with Deeds & Dice on their console. The whole board is in the code, so nobody needs the internet.
 
-## Mini-games, events and teams
-
 <p align="center">
-  <img src="images/mini-coin.jpg" alt="Tossing a coin into a cup" width="32%">
-  <img src="images/mini-cups.jpg" alt="Which cup has the coin?" width="32%">
-  <img src="images/mini-stack.jpg" alt="Stacking houses" width="32%">
+  <img src="images/maker-edit.webp" alt="Changing a street on a board of your own" width="32%">
+  <img src="images/maker-code.webp" alt="The QR code that shares a board" width="32%">
+  <img src="images/maker-board.webp" alt="The board on the console that scanned it" width="32%">
 </p>
+
+## Mini-games, events and teams
 
 Some spaces let you play for a prize. There are four mini-games and they take about fifteen seconds each.
 
@@ -72,17 +73,23 @@ Every few rounds something happens to the whole board. A street fair doubles the
 
 With four players you can also play two against two. Partners don't pay each other rent, and they win together. All of this is in House rules, and you can switch it off.
 
-## Family
-
 <p align="center">
-  <img src="images/family.jpg" alt="The family page" width="32%">
-  <img src="images/recap.jpg" alt="How a game went" width="32%">
-  <img src="images/event.jpg" alt="News of a rodeo on the Wild West board" width="32%">
+  <img src="images/mini-coin.webp" alt="Tossing a coin into a cup" width="32%">
+  <img src="images/mini-cups.webp" alt="Which cup has the coin?" width="32%">
+  <img src="images/mini-stack.webp" alt="Stacking houses" width="32%">
 </p>
+
+## Family
 
 Everyone who plays gets their own page with their wins, their biggest rent and how often they beat each other. You can take a photo with the 3DS camera and the game uses it instead of your piece on the cards. Photos are kept on your SD card and aren't sent anywhere, not even to the other consoles in a wireless game.
 
 After a game you can look at how it went: a chart of everyone's money, and the biggest moments.
+
+<p align="center">
+  <img src="images/family.webp" alt="The family page" width="32%">
+  <img src="images/recap.webp" alt="How a game went" width="32%">
+  <img src="images/event.webp" alt="News of a rodeo on the Wild West board" width="32%">
+</p>
 
 ## Pieces and dice
 
@@ -94,37 +101,41 @@ There are 20 pieces and 10 sets of dice. Some are there from the start. The rest
 
 ## Weather
 
+The model town in the middle of the board has weather and a time of day, and so does the room around it. By default they change over the course of a game. If you set Settings > Weather to Live, the game uses the real weather and daylight where you are.
+
 <p align="center">
   <img src="images/weather-sun.jpg" alt="A sunny day" width="32%">
   <img src="images/weather-rain.jpg" alt="Rain" width="32%">
   <img src="images/weather-snow.jpg" alt="Snow" width="32%">
 </p>
 
-The model town in the middle of the board has weather and a time of day, and so does the room around it. By default they change over the course of a game. If you set Settings > Weather to Live, the game uses the real weather and daylight where you are.
-
-Live is off until you choose it. To work out where you are, the game asks [GeoJS](https://www.geojs.io/) for the rough location of your internet address (or ipwho.is if GeoJS is down). It rounds that to about 10 km and asks [Open-Meteo](https://open-meteo.com/) for the weather there. The location isn't saved, on the console or anywhere else by the game.
-
-## Playing
-
-Everything works with the buttons or the touch screen. A does whatever is highlighted and B goes back. To roll, press A, flick the dice up the touch screen, or shake the console and stop to throw them.
-
-If you're stuck, tap the question mark. It suggests a move and tells you why.
-
 ## Several consoles
-
-<p align="center"><img src="images/together.jpg" alt="Two consoles in the same game" width="66%"></p>
 
 Two to four people in the same room can each play on their own 3DS or 2DS. Every console needs the game, in the same version. Choose Play together on the title screen, then one person picks Host a game and the others pick Join a game. Computer players can fill the empty seats.
 
 If somebody closes their console or walks out of range, the game waits for them. If they don't come back, the computer can take over, and they get their seat back when they return.
 
-## Which consoles it runs on
+<p align="center"><img src="images/together.webp" alt="Two consoles in the same game" width="66%"></p>
+
+## Buttons
+
+Everything works with the buttons or the touch screen. A does whatever is highlighted and B goes back. To roll, press A, flick the dice up the touch screen, or shake the console and stop to throw them.
+
+If you're stuck, tap the question mark. It suggests a move and tells you why.
+
+## Which consoles
 
 3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. The 3D slider works on the models that have one. On the small-screen models the camera sits a little closer to the board, and if an older console can't keep up, the game drops some of the scenery before it drops frames.
 
 The download is about 40 MB. Leave roughly 90 MB free on the SD card so updates have room to install.
 
-## Questions
+## What it uses the internet for
+
+Updates come from this page.
+
+Live weather is off until you choose it. To work out where you are, the game asks [GeoJS](https://www.geojs.io/) for the rough location of your internet address (or ipwho.is if GeoJS is down). It rounds that to about 10 km and asks [Open-Meteo](https://open-meteo.com/) for the weather there. The game doesn't save the location, on the console or anywhere else.
+
+## If something doesn't work
 
 **FBI says the download failed.** Check the date and time in System Settings, then try again. If the code still won't work, use the .cia link above.
 
@@ -132,10 +143,14 @@ The download is about 40 MB. Leave roughly 90 MB free on the SD card so updates 
 
 **Can I play online?** No, only with people in the same room.
 
-**Something's broken.** Open an [issue](https://github.com/ShadowsDistant/deeds-and-dice/issues) and say which console you have and what you were doing. The version number is at the bottom of the title screen.
+**Something else.** [Open an issue](https://github.com/ShadowsDistant/deeds-and-dice/issues) and say which console you have, what you were doing, and the version shown on the title screen.
 
 ## Credits
 
 The music is by Cleyton Kauffman, Brian Boyko and Bryan Teoh. Most of the sounds are Kenney's. Weather data comes from [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Fonts, libraries and licenses are listed in [CREDITS.md](CREDITS.md).
 
-This is a homebrew game. Nintendo didn't make it and has nothing to do with it.
+---
+
+Made by Halyard Interactive, who also make [Sizzle & Fizz](https://github.com/ShadowsDistant/sizzle-and-fizz) and [Popcorn & Play](https://github.com/ShadowsDistant/popcorn-and-play).
+
+This is homebrew. Nintendo didn't make it and has nothing to do with it.
