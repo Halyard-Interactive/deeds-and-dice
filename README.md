@@ -1,6 +1,6 @@
 <p align="center"><img src="images/header.jpg" alt="Deeds &amp; Dice" width="100%"></p>
 
-Deeds & Dice is a property board game for the Nintendo 3DS family. Buy the streets, build on them, collect the rent, and try to be the last one with any money. Up to four people can pass one console around, and the computer plays the seats nobody takes.
+Deeds & Dice is a property board game for the Nintendo 3DS family. Buy the streets, build on them, collect the rent, and try to be the last one with any money. Up to four people can pass one console around or play on their own consoles over local wireless, and the computer plays the seats nobody takes.
 
 <p align="center">
   <img src="images/shot-seaside.jpg" alt="Picking a prize card at the Seaside arcade" width="32%">
@@ -46,6 +46,44 @@ After that, the game updates itself. It looks for a new release here when it sta
 
 A Quick game deals everyone a few properties at the start and stops after 30 rounds. A full game goes on until one player is left. You can also change the house rules: auctions, mortgages, the jail fine, money on the free corner and so on.
 
+## Your own boards
+
+<p align="center">
+  <img src="images/maker-edit.jpg" alt="Changing a street on a board of your own" width="32%">
+  <img src="images/maker-code.jpg" alt="The QR code that shares a board" width="32%">
+  <img src="images/maker-board.jpg" alt="The board on the console that scanned it" width="32%">
+</p>
+
+Make a board starts from one of the boards above. Change the names of the streets, groups and stations, pick colors, and make things cheaper or more expensive. You can play it straight away, and you can keep four.
+
+To give a board to somebody, choose Share it and have them scan the code with Deeds & Dice on their console. The whole board is in the code, so nobody needs the internet.
+
+## Mini-games, events and teams
+
+<p align="center">
+  <img src="images/mini-coin.jpg" alt="Tossing a coin into a cup" width="32%">
+  <img src="images/mini-cups.jpg" alt="Which cup has the coin?" width="32%">
+  <img src="images/mini-stack.jpg" alt="Stacking houses" width="32%">
+</p>
+
+Some spaces let you play for a prize. There are four mini-games and they take about fifteen seconds each.
+
+Every few rounds something happens to the whole board. A street fair doubles the rent on one color, snow closes the stations, or everyone gets paid double for passing Start. With live weather on, real snow or a storm outside makes those more likely.
+
+With four players you can also play two against two. Partners don't pay each other rent, and they win together. All of this is in House rules, and you can switch it off.
+
+## Family
+
+<p align="center">
+  <img src="images/family.jpg" alt="The family page" width="32%">
+  <img src="images/recap.jpg" alt="How a game went" width="32%">
+  <img src="images/event.jpg" alt="News of a rodeo on the Wild West board" width="32%">
+</p>
+
+Everyone who plays gets their own page with their wins, their biggest rent and how often they beat each other. You can take a photo with the 3DS camera and the game uses it instead of your piece on the cards. Photos are kept on your SD card and aren't sent anywhere, not even to the other consoles in a wireless game.
+
+After a game you can look at how it went: a chart of everyone's money, and the biggest moments.
+
 ## Pieces and dice
 
 <p align="center"><img src="images/pieces.jpg" alt="All twenty pieces" width="100%"></p>
@@ -72,11 +110,19 @@ Everything works with the buttons or the touch screen. A does whatever is highli
 
 If you're stuck, tap the question mark. It suggests a move and tells you why.
 
+## Several consoles
+
+<p align="center"><img src="images/together.jpg" alt="Two consoles in the same game" width="66%"></p>
+
+Two to four people in the same room can each play on their own 3DS or 2DS. Every console needs the game, in the same version. Choose Play together on the title screen, then one person picks Host a game and the others pick Join a game. Computer players can fill the empty seats.
+
+If somebody closes their console or walks out of range, the game waits for them. If they don't come back, the computer can take over, and they get their seat back when they return.
+
 ## Which consoles it runs on
 
 3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. The 3D slider works on the models that have one. On the small-screen models the camera sits a little closer to the board, and if an older console can't keep up, the game drops some of the scenery before it drops frames.
 
-The download is about 35 MB. Leave roughly 80 MB free on the SD card so updates have room to install.
+The download is about 40 MB. Leave roughly 90 MB free on the SD card so updates have room to install.
 
 ## Questions
 
@@ -84,7 +130,7 @@ The download is about 35 MB. Leave roughly 80 MB free on the SD card so updates 
 
 **Where are my saved games?** In `/3ds/ceasedesist/` on the SD card. Deleting the game from the HOME Menu leaves them there, so you can reinstall and carry on.
 
-**Can I play over local wireless or online?** No, it's one console for now.
+**Can I play online?** No, only with people in the same room.
 
 **Something's broken.** Open an [issue](https://github.com/ShadowsDistant/deeds-and-dice/issues) and say which console you have and what you were doing. The version number is at the bottom of the title screen.
 
