@@ -10,7 +10,7 @@ All three songs are CC0 1.0.
 
 ## Sounds
 
-Recorded by [Kenney](https://kenney.nl) (Casino Audio, Impact Sounds, RPG Audio and Interface Sounds). The tune you hear when you win is a ukulele by FOSSarts with a guitar chord by spitefuloctopus, both from freesound.org. All CC0 1.0.
+Recorded by [Kenney](https://kenney.nl) (Casino Audio, Impact Sounds, RPG Audio and Interface Sounds). The tune you hear when you win is a ukulele by FOSSarts with a guitar chord by spitefuloctopus, both from freesound.org. The pieces landing on the board are chess pieces recorded by JJTaynos, also from freesound.org. All CC0 1.0.
 
 ## Pictures
 

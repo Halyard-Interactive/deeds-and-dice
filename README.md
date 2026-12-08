@@ -9,9 +9,9 @@ Deeds & Dice is a property board game for the Nintendo 3DS and 2DS. Buy the stre
 </p>
 
 <p align="center">
-  <img src="images/seaside.webp" alt="Picking a prize card at the Seaside arcade" width="32%">
-  <img src="images/west.webp" alt="Rolling the dice on the Wild West board" width="32%">
-  <img src="images/collection.webp" alt="The collection of pieces" width="32%">
+  <img src="images/west.webp" alt="Paying rent on the Wild West board" width="32%">
+  <img src="images/space.webp" alt="A turn on the Outer Space board" width="32%">
+  <img src="images/collection.webp" alt="The collection of pieces, with the burger picked" width="32%">
 </p>
 
 ## Install
@@ -32,37 +32,38 @@ After that, the game updates itself. It looks for a new release here when it sta
 
 ## The boards
 
-<p align="center"><img src="images/all-boards.jpg" alt="The eight boards" width="100%"></p>
+<p align="center"><img src="images/all-boards.jpg" alt="All the boards on one table" width="100%"></p>
 
 | Board | What's on it | How to get it |
 |---|---|---|
-| Town | An ordinary town, and a good first board | Open from the start |
-| World Cities | Porto to New York | Open from the start |
-| Companies | Made-up firms with offices and towers | Open from the start |
+| Classic | The one everybody knows, in three editions: Town, World Cities and Companies | Open from the start |
+| Fun Fair | Small and quick. Stalls cost a few tickets, and a game takes about ten minutes | Open from the start |
 | Cease & Desist | Different rules: you win by breaking up somebody else's monopoly | Open from the start |
 | Seaside | A shorter board with a pier and an arcade | Win a game |
+| Rascal Row | You can cheat, and so can everyone else. Getting caught costs you | Win 2 games |
 | Wild West | A main street, a railway and a gold mine | Win 3 games |
+| Night Market | You can buy any stall off its owner, and they have to sell | Win 4 games |
 | Fairy Tale | A castle, a village and a secret passage | Win 5 games |
 | Outer Space | A moon base and wormholes | Win 8 games |
 
-A Quick game deals everyone a few properties at the start and stops after 30 rounds. A full game goes on until one player is left. You can also change the house rules: auctions, mortgages, the jail fine, money on the free corner and so on.
+On most boards a Quick game deals everyone a few properties at the start and stops after 30 rounds, and a full game goes on until one player is left. There are 22 house rules to change if you like: starting money, rents, auctions, mortgages, the jail fine, money on the free corner and so on.
 
 <p align="center">
   <img src="images/boards.webp" alt="Choosing a board" width="32%">
-  <img src="images/fairytale.webp" alt="Snow on the Fairy Tale board" width="32%">
-  <img src="images/space.webp" alt="The Outer Space board" width="32%">
+  <img src="images/rascal.webp" alt="Rascal Row asks whether Gus played fair" width="32%">
+  <img src="images/night.webp" alt="Landing on somebody's stall at the Night Market" width="32%">
 </p>
 
 ## Your own boards
 
-Make a board starts from one of the boards above. Change the names of the streets, groups and stations, pick colors, and make things cheaper or more expensive. You can play it straight away, and you can keep four.
+Make a board gives you a finished board that you can play straight away, and you change as much of it as you want. That can be one street name, or every rent, price and prize, what each space is, the cards in both decks, the colors and pictures, and what the money is called. You can keep eight boards.
 
-To give a board to somebody, choose Share it and have them scan the code with Deeds & Dice on their console. The whole board is in the code, so nobody needs the internet.
+To give a board to somebody, choose Share it and have them scan the code with Deeds & Dice on their console. The whole board is in the code (a much-changed one takes a few codes, shown in turn), so nobody needs the internet.
 
 <p align="center">
   <img src="images/maker-edit.webp" alt="Changing a street on a board of your own" width="32%">
-  <img src="images/maker-code.webp" alt="The QR code that shares a board" width="32%">
-  <img src="images/maker-board.webp" alt="The board on the console that scanned it" width="32%">
+  <img src="images/maker-rents.webp" alt="Changing the rents on its deed" width="32%">
+  <img src="images/maker-code.webp" alt="The QR codes that share a board" width="32%">
 </p>
 
 ## Mini-games, events and teams
@@ -81,23 +82,23 @@ With four players you can also play two against two. Partners don't pay each oth
 
 ## Family
 
-Everyone who plays gets their own page with their wins, their biggest rent and how often they beat each other. You can take a photo with the 3DS camera and the game uses it instead of your piece on the cards. Photos are kept on your SD card and aren't sent anywhere, not even to the other consoles in a wireless game.
+Everyone who plays gets their own page with their wins, their biggest rent and how often they beat each other. You choose a piece and dice for each person there. You can also take a photo with the 3DS camera, and the game uses it instead of the piece on the cards. Photos are kept on your SD card and aren't sent anywhere, not even to the other consoles in a wireless game.
 
 After a game you can look at how it went: a chart of everyone's money, and the biggest moments.
 
 <p align="center">
   <img src="images/family.webp" alt="The family page" width="32%">
   <img src="images/recap.webp" alt="How a game went" width="32%">
-  <img src="images/event.webp" alt="News of a rodeo on the Wild West board" width="32%">
+  <img src="images/event.webp" alt="News on Rascal Row: building is cheap this round" width="32%">
 </p>
 
 ## Pieces and dice
 
-<p align="center"><img src="images/pieces.jpg" alt="All twenty pieces" width="100%"></p>
+<p align="center"><img src="images/pieces.jpg" alt="All 28 pieces" width="100%"></p>
 
-There are 20 pieces and 10 sets of dice. Some are there from the start. The rest open up as you play, for things like rolling ten doubles or winning a couple of auctions. The dice you pick are only used for your own rolls.
+There are 28 pieces and 24 sets of dice. Some are there from the start. The rest open up as you play, for things like rolling ten doubles or winning a couple of auctions, and eight of them are for things you do in our other two apps. The dice you pick are only used for your own rolls.
 
-<p align="center"><img src="images/dice.jpg" alt="The ten sets of dice" width="100%"></p>
+<p align="center"><img src="images/dice.jpg" alt="All 24 sets of dice" width="100%"></p>
 
 ## Weather
 
@@ -121,13 +122,13 @@ If somebody closes their console or walks out of range, the game waits for them.
 
 Everything works with the buttons or the touch screen. A does whatever is highlighted and B goes back. To roll, press A, flick the dice up the touch screen, or shake the console and stop to throw them.
 
-If you're stuck, tap the question mark. It suggests a move and tells you why.
+If you're stuck, tap the question mark. It suggests a move and tells you why. The magnifying glass beside it (or X) shows a map of the board: tap a space to see its card, or a player to see where they are.
 
 ## Which consoles
 
-3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. The 3D slider works on the models that have one. On the small-screen models the camera sits a little closer to the board, and if an older console can't keep up, the game drops some of the scenery before it drops frames.
+3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. The 3D slider works on the models that have one, and the small status light glows in the color of whoever's turn it is. On the small-screen models the camera sits a little closer to the board, and if an older console can't keep up, the game drops some of the scenery before it drops frames.
 
-The download is about 40 MB. Leave roughly 90 MB free on the SD card so updates have room to install.
+The download is about 50 MB. Leave roughly 110 MB free on the SD card so updates have room to install.
 
 ## What it uses the internet for
 
@@ -147,10 +148,10 @@ Live weather is off until you choose it. To work out where you are, the game ask
 
 ## Credits
 
-The music is by Cleyton Kauffman, Brian Boyko and Bryan Teoh. Most of the sounds are Kenney's. Weather data comes from [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Fonts, libraries and licenses are listed in [CREDITS.md](CREDITS.md).
+The music is by Cleyton Kauffman, Brian Boyko and Bryan Teoh. Most of the sounds are Kenney's, and the pieces landing are chess pieces recorded by JJTaynos. Weather data comes from [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Fonts, libraries and licenses are listed in [CREDITS.md](CREDITS.md).
 
 ---
 
-Made by Halyard Interactive, who also make [Sizzle & Fizz](https://github.com/Halyard-Interactive/sizzle-and-fizz) and [Popcorn & Play](https://github.com/Halyard-Interactive/popcorn-and-play).
+Made by Halyard Interactive, who also make [Sizzle & Fizz](https://github.com/Halyard-Interactive/sizzle-and-fizz), [Popcorn & Play](https://github.com/Halyard-Interactive/popcorn-and-play) and [Halyard Hub](https://github.com/Halyard-Interactive/halyard-hub).
 
 This is homebrew. Nintendo didn't make it and has nothing to do with it.
